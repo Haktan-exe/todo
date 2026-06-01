@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/x-icon" href="Sprite-0001.png">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="add-list-btn-wrapper" hidden>
+    <button class="add-list-btn" id="add-list-btn">Add List</button>
+    <button class="add-list-btn" id="add-note-btn">Add Note</button>
+  </div>
+
+  
+  <!-- BOARD -->
+  <main class="board" id="board">
+
+    <!-- LIST: Yapılacaklar -->
+    <div class="list" data-list-id="yapilacaklar" draggable="true">
+      <div class="list-header">
+        <h2 class="list-title">Yapılacaklar</h2>
+        <span class="card-count">3</span>
+        <button class="list-menu-btn" title="Menü">⋯</button>
+      </div>
+      <ul class="card-list" id="list-yapilacaklar">
+        <li class="card" draggable="true">
+          <div class="card-warp-done-first"></div>
+          <div class="card-warp-done-second"></div>
+          <span class="card-circle-btn" title="Tamamlandı olarak işaretle"></span>
+          <span class="card-name">Login Page</span>
+        </li>
+        <li class="card" draggable="true">
+          <span class="card-circle-btn" title="Tamamlandı olarak işaretle"></span>
+          <span class="card-name">Opening Page</span>
+        </li>
+        <li class="card" draggable="true">
+          <span class="card-circle-btn" title="Tamamlandı olarak işaretle"></span>
+          <span class="card-name">Maın Page</span>
+        </li>
+      </ul>
+      <div class="list-footer">
+        <button class="add-card-btn" data-list="yapilacaklar">Kart ekle</button>
+      </div>
+    </div>
+    <!-- Add List Button -->
+  
+  </main>
+
+  <!-- CARD DETAIL MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="card-modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-list-label">Liste: <span id="modal-list-name"></span></p>
+      <div class="modal-body">
+        <label for="modal-desc">Açıklama</label>
+        <textarea id="modal-desc" placeholder="Açıklama ekle..."></textarea>
+        <div class="modal-actions">
+          <button class="btn-save" id="modal-save">Kaydet</button>
+          <button class="btn-cancel" id="modal-cancel">İptal</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME TOGGLE BUTTON -->
+  <button class="theme-mode" id="theme-toggle" title="Tema Değiştir">
+    <!-- Moon Icon (visible in dark mode) -->
+    <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <!-- Sun Icon (visible in light mode) -->
+    <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    <span class="theme-label" id="theme-label">Light</span>
+  </button>
+  
+
+  <script src="script2.js"></script>
+</body>
+</html>
